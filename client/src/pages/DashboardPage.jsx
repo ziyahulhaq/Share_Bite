@@ -45,7 +45,7 @@ function DashboardPage() {
             <span className="card-emoji">{action.emoji}</span>
             <h3>{action.title}</h3>
             <p>{action.description}</p>
-            <span className="card-link">Open Section -></span>
+            <span className="card-link">Open Section -&gt;</span>
           </Link>
         ))}
       </div>
