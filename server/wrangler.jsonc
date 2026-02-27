@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "share-bite-client",
+  "name": "share-bite-server",
   "compatibility_date": "2026-02-27",
   "build": {
     "command": "npm --prefix ../client install && npm --prefix ../client run build"
