@@ -99,7 +99,7 @@ function RestaurantsPage() {
   return (
     <section className="page-grid">
       <article className="panel">
-        <h2>🍴 Restaurants - Bulk Food</h2>
+        <h2>Restaurants - Bulk Food</h2>
         <p>Register surplus inventory and mark donation availability.</p>
 
         <form onSubmit={onSubmit} className="form-grid">

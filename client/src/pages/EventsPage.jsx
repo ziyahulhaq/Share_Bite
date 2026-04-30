@@ -99,7 +99,7 @@ function EventsPage() {
   return (
     <section className="page-grid">
       <article className="panel">
-        <h2>💍 Weddings / Events</h2>
+        <h2>Weddings / Events</h2>
         <p>Log post-event leftovers and trigger NGO pickup notifications.</p>
 
         <form onSubmit={onSubmit} className="form-grid">

@@ -124,7 +124,7 @@ function HomePage() {
   return (
     <section className="page-grid">
       <article className="panel">
-        <h2>🏠 Home Food Tracker</h2>
+        <h2>Home Food Tracker</h2>
         <p>Add household food items and monitor expiry before waste happens.</p>
 
         <form onSubmit={onSubmit} className="form-grid">

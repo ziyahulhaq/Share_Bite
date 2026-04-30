@@ -71,7 +71,7 @@ function AvailableFoodPage() {
     <section className="panel">
       <div className="available-header">
         <div>
-          <h2>🥗 Available Food</h2>
+          <h2>Available Food</h2>
           <p>All food items added from Home, Restaurants, and Events are listed below.</p>
         </div>
         <button className="btn secondary" onClick={loadAllFoods}>
